@@ -1,3 +1,5 @@
+import { LockClosedIcon, TruckIcon, ArrowUturnLeftIcon, MapPinIcon } from '@heroicons/react/24/outline';
+
 export const products = [
   {
     id: 1,
@@ -61,7 +63,7 @@ export const products = [
     id: 4,
     category: "Casual",
     title: "Power Suit Ensemble",
-    slug: "power-suit-ensemble",
+    slug: "Power-Suit-Ensemble",
     prices: {
       black: "$125.50",
       green: "$130.90",
@@ -78,3 +80,87 @@ export const products = [
     colors: ["black", "green", "red", "white"],
   },
 ];
+
+
+export const Newproduct = [
+  {
+    id: 1,
+    category: "Work & Office",
+    title: "Professional Pinstripe",
+    slug: "profession-pinstripe",
+    price: "$124.90",
+    image: "/img-01.jpg",
+  },
+  {
+    id: 2,
+    category: "Activewear",
+    title: "Relaxed Fit Joggers",
+    slug: "relaxed-fit-joggers",
+    price: "$145.50",
+    image: "/img-02.jpg",
+  },
+  {
+    id: 3,
+    category: "Evening Dress",
+    title: "Urban Chic Ensemble",
+    slug: "urban-chic-ensemble",
+    price: "$124.90",
+    image: "/img-03.jpg",
+  },
+  {
+    id: 4,
+    category: "Activewear",
+    title: "Weekend Wanderlust",
+    slug: "weekend-wanderlust",
+    price: "$125.50",
+    image: "/img-04.jpg",
+  },
+];
+export const features = [
+  {
+    title: 'Secure Payments',
+    description: 'Shop with confidence knowing that your transactions are safeguarded.',
+    icon: <LockClosedIcon className="h-8 w-8 mx-auto text-black" />,
+  },
+  {
+    title: 'Free Shipping',
+    description: 'Shopping with no extra charges - savor the liberty of complimentary shipping on every order.',
+    icon: <TruckIcon className="h-8 w-8 mx-auto text-black" />,
+  },
+  {
+    title: 'Easy Returns',
+    description: 'With our hassle-free Easy Returns, changing your mind has never been more convenient.',
+    icon: <ArrowUturnLeftIcon className="h-8 w-8 mx-auto text-black" />,
+  },
+  {
+    title: 'Order Tracking',
+    description: 'Stay in the loop with our Order Tracking feature - from checkout to your doorstep.',
+    icon: <MapPinIcon className="h-8 w-8 mx-auto text-black" />,
+  },
+];
+export const footerLinks = {
+  Menu: [
+    { name: "Home", link: "#" },
+    { name: "Shop", link: "#" },
+    { name: "About Us", link: "#" },
+    { name: "Contact Us", link: "#" },
+  ],
+  Categories: [
+    { name: "Casual", link: "#" },
+    { name: "Work & Office", link: "#" },
+    { name: "Activewear", link: "#" },
+    { name: "Evening Dresses", link: "#" },
+  ],
+  Resources: [
+    { name: "Contact Support", link: "#" },
+    { name: "FAQ", link: "#" },
+    { name: "Live Chat", link: "#" },
+    { name: "Returns", link: "#" },
+  ],
+  "Social Media": [
+    { name: "Facebook", link: "#" },
+    { name: "Twitter", link: "#" },
+    { name: "Instagram", link: "#" },
+    { name: "Pinterest", link: "#" },
+  ],
+};
